@@ -1,0 +1,12 @@
+name = "highest-bid-worker"
+main = "worker/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "highest-bid-db"
+database_id = "adc5c914-0700-4a2a-bec5-d8c8b021551b"
